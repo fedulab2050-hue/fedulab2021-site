@@ -642,3 +642,18 @@ p, li, dd, summary, figcaption { text-wrap: pretty; }
 .post-cover { margin: 0 0 32px; }
 .post-cover img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
 .post-cover figcaption { margin-top: 8px; font-size: .875rem; color: var(--muted); }
+
+/* 갤러리 글: 행사 개요·후기·자격 안내 */
+.post-sub { margin: 36px 0 14px; font-size: 1.1rem; font-weight: 700; color: var(--ink); }
+.post-info { display: grid; grid-template-columns: 110px 1fr; border-top: 2px solid var(--ink); margin-bottom: 32px; }
+.post-info dt, .post-info dd { padding: 12px 8px; border-bottom: 1px solid var(--line); margin: 0; }
+.post-info dt { font-weight: 600; color: var(--ink); }
+.post-quote { margin: 0 0 14px; padding: 16px 20px; background: var(--paper); border-left: 3px solid var(--brand); border-radius: 0 var(--radius) var(--radius) 0; line-height: 1.7; }
+.post-notice { max-width: 760px; margin-top: 32px; font-size: .85rem; line-height: 1.7; color: var(--muted); }
+@media (max-width: 480px) { .post-info { grid-template-columns: 1fr; } .post-info dt { border-bottom: 0; padding-bottom: 0; } }
+.post-curri { list-style: none; margin: 0 0 32px; padding: 0; border-top: 2px solid var(--ink); }
+.post-curri > li { padding: 14px 4px; border-bottom: 1px solid var(--line); }
+.post-curri .c-head { margin: 0; font-weight: 700; color: var(--ink); }
+.post-curri .c-no { display: inline-block; min-width: 56px; color: var(--brand); font-variant-numeric: tabular-nums; }
+.post-curri ul { margin: 6px 0 0 56px; padding-left: 1em; color: var(--text); font-size: .95rem; line-height: 1.7; }
+@media (max-width: 480px) { .post-curri ul { margin-left: 0; } }
